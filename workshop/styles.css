@@ -1,0 +1,23 @@
+nav{
+	display:flex;
+	justify-content: space-between;
+	padding:10px 25px;
+}
+.nav-bar-header{
+	display:flex;
+	align-items: center;
+	gap:5px;
+	margin-left:15px;
+	color:red;
+	cursor:pointer;
+}
+
+.nav-ul{
+	list-style: none;
+	display: flex;
+	gap:2rem;
+	cursor:pointer;
+
+}.nav-bar-header p{
+	color: black;
+}
